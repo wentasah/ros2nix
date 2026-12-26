@@ -71,6 +71,7 @@
           nativeBuildInputs = with pkgs; [
             installShellFiles
             python3Packages.argcomplete
+            python3Packages.pyprojectVersionPatchHook
           ];
           propagatedBuildInputs = with pkgs; [
             git
