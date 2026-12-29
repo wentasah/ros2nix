@@ -117,11 +117,11 @@
     "rosdistro": {
       "flake": false,
       "locked": {
-        "lastModified": 1798048631,
-        "narHash": "sha256-TFL1RlJE+p/+/6j4UWC5G9xVR3lBLX35fR1O9YKKACM=",
+        "lastModified": 1798516632,
+        "narHash": "sha256-AnGiBVP5IAbRKCGvCQZFCA9wEQ6E59t7V1Q3YWHBEKA=",
         "owner": "ros",
         "repo": "rosdistro",
-        "rev": "5fdbaa0614d977dbc42334eab0b5f0ebd3396665",
+        "rev": "e1ed3b6f6d6758a73b384fca1852397135857ee2",
         "type": "github"
       },
       "original": {
